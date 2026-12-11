@@ -1,0 +1,30 @@
+[gd_scene load_steps=1 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1"]
+
+[Node name="Player" type="CharacterBody2D"]
+script=ExtResource(1)
+
+[Node name="BodyPlaceholder" type="ColorRect" parent="."]
+position=Vector2(0, -4)
+size=Vector2(14, 24)
+color=Color(0.18, 0.20, 0.26, 1.0)
+
+[Node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position=Vector2(0, -2)
+
+[Node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position=Vector2(0, -2)
+shape=SubResource(1)
+
+[Node name="InteractionArea" type="Area2D" parent="."]
+position=Vector2(18, 0)
+[Node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea"]
+position=Vector2(0, 0)
+shape=SubResource(2)
+
+[sub_resource type="RectangleShape2D" id="1"]
+size=Vector2(12, 20)
+
+[sub_resource type="CircleShape2D" id="2"]
+radius=26

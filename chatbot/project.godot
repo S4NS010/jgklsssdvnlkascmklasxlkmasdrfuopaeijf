@@ -1,0 +1,52 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="El Reino Que Olvidó A Dios"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/test_width=640
+window/test_height=360
+window/resizable=false
+window/borderless=false
+window/vsync/via_compositor=false
+
+[input]
+
+move_left={
+"deadzone": 0.0,
+"events": [[0, 97, 0, 0, 0, false, false, false]]
+}
+move_right={
+"deadzone": 0.0,
+"events": [[0, 100, 0, 0, 0, false, false, false]]
+}
+jump={
+"deadzone": 0.0,
+"events": [[0, 119, 0, 0, 0, false, false, false], [0, 32, 0, 0, 0, false, false, false]]
+}
+interact={
+"deadzone": 0.0,
+"events": [[0, 101, 0, 0, 0, false, false, false]]
+}
+
+[rendering]
+
+quality/drivers/driver="compatibility"
+quality/filters/default_texture_filter=0
+quality/filters/default_texture_anisotropic_filter=0
+quality/use_filter_clip=0
+quality/upscaling/default_quality_filter=0

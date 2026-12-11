@@ -1,0 +1,40 @@
+[gd_resource type="SpriteFrames" load_steps=1 format=3]
+
+[animation name="idle"]
+looped=true
+speed=1.0
+frames=1
+[frame 0]
+time_offset=0.0
+
+[animation name="walk"]
+looped=true
+speed=10.0
+frames=2
+[frame 0]
+time_offset=0.0
+[frame 1]
+time_offset=0.5
+
+[animation name="jump"]
+looped=false
+speed=1.0
+frames=1
+[frame 0]
+time_offset=0.0
+
+[animation name="fall"]
+looped=false
+speed=1.0
+frames=1
+[frame 0]
+time_offset=0.0
+
+[animation name="land"]
+looped=false
+speed=10.0
+frames=2
+[frame 0]
+time_offset=0.0
+[frame 1]
+time_offset=0.5
